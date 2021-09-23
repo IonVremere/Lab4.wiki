@@ -1,1 +1,1 @@
-Welcome to the Lab4 wiki!
+Lab4 wiki!
